@@ -1,0 +1,15 @@
+fastapi[all]
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+pydantic
+pydantic-settings
+httpx
+beautifulsoup4
+playwright
+celery==5.4.7
+redis
+APScheduler
+python-dotenv
+openai
+pytest
