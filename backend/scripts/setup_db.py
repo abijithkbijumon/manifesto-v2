@@ -42,7 +42,10 @@ def parse_args() -> ArgumentParser:
     return parser.parse_args()
 
 
-def get_admin_dsn(database_url: str) -> tuple[str, str]:
+from typing import Tuple
+
+
+def get_admin_dsn(database_url: str) -> Tuple[str, str]:
     url = make_url(database_url)
     if url.drivername not in ("postgresql", "postgresql+asyncpg"):
         raise ValueError("Automatic database creation currently supports PostgreSQL only.")

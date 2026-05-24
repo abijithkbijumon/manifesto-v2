@@ -7,7 +7,7 @@ pydantic-settings
 httpx
 beautifulsoup4
 playwright
-celery==5.4.7
+celery==5.4.0
 redis
 APScheduler
 python-dotenv
